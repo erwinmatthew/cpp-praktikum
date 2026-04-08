@@ -28,6 +28,8 @@ FetchContent_MakeAvailable(googletest)
 # Build Tests
 enable_testing()
 add_executable(tests
+        src/Complex.cpp
+        src/Complex.hpp
         src/Complex_public.test.cpp
 )
 target_link_libraries(tests PRIVATE GTest::gtest_main)
