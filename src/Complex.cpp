@@ -16,7 +16,7 @@ double Complex::imag() const {
 }
 
 double Complex::abs() const {
-    return std::hypot(real_, imag_);
+    return std::sqrt(real_ * real_ + imag_ * imag_);
 }
 
 double Complex::angle() const {
@@ -54,6 +54,7 @@ Complex operator/(const Complex& lhs, const Complex& rhs) {
     };
 }
 
+// Imprime el numero complejo con formato a+bi o a-bi.
 std::ostream& operator<<(std::ostream& os, const Complex& value) {
     os << value.real();
     if (value.imag() >= 0) {

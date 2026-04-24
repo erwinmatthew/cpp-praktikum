@@ -1,17 +1,17 @@
 #pragma once
 
 #include <iosfwd>
-
+#include <ostream>
 class Complex {
 public:
     Complex();
     Complex(double real, double imag);
 
-    double real() const;
-    double imag() const;
+    [[nodiscard]] double real() const;
+    [[nodiscard]] double imag() const;
 
-    double abs() const;
-    double angle() const;
+    [[nodiscard]] double abs() const;
+    [[nodiscard]] double angle() const;
 
     static Complex from_euler(double magnitude, double angle);
 
